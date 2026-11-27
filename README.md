@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Rima Saha**, a B.Tech CSE (Data Science) graduate seeking Data Engineer and Data Analyst roles.
 
-**Live site:** https://rimasaha-01.github.io/Portfolio/
+**Live site:** [https://rimasaha-01.github.io/Portfolio/](https://rimasaha-01.github.io/Portfolio_Rima/)
 
 ## Overview
 
